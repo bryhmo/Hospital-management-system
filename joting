@@ -1,0 +1,97 @@
+| Element             | Tailwind Color | Hex Code  | Purpose               |
+| ------------------- | -------------- | --------- | --------------------- |
+| **Primary**         | `blue-600`     | `#2563EB` | Buttons, headers, nav |
+| **Primary Hover**   | `blue-700`     | `#1D4ED8` | Button hover states   |
+| **Accent**          | `teal-500`     | `#14B8A6` | Links, highlights     |
+| **Background**      | `gray-100`     | `#F3F4F6` | App background        |
+| **Card Background** | `white`        | `#FFFFFF` | Panels, forms         |
+| **Text Primary**    | `gray-800`     | `#1F2937` | Main text             |
+| **Text Secondary**  | `gray-500`     | `#6B7280` | Subtext               |
+| **Error**           | `red-500`      | `#EF4444` | Validation messages   |
+| **Success**         | `green-500`    | `#22C55E` | Success alerts        |
+
+
+/hospital_management_system/
+│
+├── /app/
+│   ├── /config/
+│   │   ├── database.php            # DB connection
+│   │   └── config.php              # Site-level settings
+│   │
+│   ├── /controllers/
+│   │   ├── AuthController.php
+│   │   ├── PatientController.php
+│   │   ├── DoctorController.php
+│   │   ├── AppointmentController.php
+│   │   ├── RehabController.php
+│   │   ├── PharmacyController.php
+│   │   ├── BillingController.php
+│   │   ├── LabController.php
+│   │   └── ReportController.php
+│   │
+│   ├── /models/
+│   │   ├── User.php
+│   │   ├── Patient.php
+│   │   ├── Doctor.php
+│   │   ├── Appointment.php
+│   │   ├── Rehabilitation.php
+│   │   ├── Prescription.php
+│   │   ├── Pharmacy.php
+│   │   ├── Bill.php
+│   │   ├── Payment.php
+│   │   └── LabTest.php
+│   │
+│   └── /helpers/
+│       ├── auth.php                # Login/session helpers
+│       ├── sanitizer.php           # Input sanitization
+│       ├── validator.php           # Form validation
+│       └── mailer.php              # Email notifications
+│
+├── /public/
+│   ├── /assets/
+│   │   ├── /css/ (Tailwind compiled files)
+│   │   ├── /js/
+│   │   └── /images/
+│   ├── index.php                   # Entry point (routes)
+│   └── .htaccess                   # URL rewriting
+│
+├── /views/
+│   ├── /layouts/
+│   │   ├── header.php
+│   │   ├── sidebar.php
+│   │   ├── footer.php
+│   │
+│   ├── /auth/
+│   │   ├── login.php
+│   │   └── register.php
+│   │
+│   ├── /patients/
+│   │   ├── list.php
+│   │   ├── create.php
+│   │   ├── view.php
+│   │
+│   ├── /appointments/
+│   │   ├── schedule.php
+│   │   ├── manage.php
+│   │
+│   ├── /rehab/
+│   │   ├── sessions.php
+│   │   ├── progress.php
+│   │
+│   ├── /pharmacy/
+│   │   ├── inventory.php
+│   │   ├── issue.php
+│   │
+│   ├── /billing/
+│   │   ├── bills.php
+│   │   ├── payments.php
+│   │
+│   └── /reports/
+│       └── dashboard.php
+│
+├── /tests/
+│   ├── unit/
+│   └── integration/
+│
+├── composer.json                   # For autoloading & dependencies
+└── README.md
